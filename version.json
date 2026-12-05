@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.6.apk",
-  "sha256": "5eb651ff5cb40d07440013f2dd425676926cd93fc1559fb26fc45314942f780c",
-  "notes": "Jeito iPhone: notificação aparece e some, tocar abre o app, segurar expande. Alertas do sistema, animações de mola."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.7.apk",
+  "sha256": "621caf68eb93391acfa92c1d9e2483377dc3313e08754e442bfb1f229ee825d0",
+  "notes": "Tudo da 0.6 (jeito iPhone, alertas do sistema, animações de mola) e a atualização pelo app corrigida."
 }

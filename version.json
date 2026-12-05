@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.11.apk",
-  "sha256": "cb0cbfac932348e0df60467d95fdab53e462590cb4f3af26c172a6ae213aa300",
-  "notes": "Placa do Uber e 99 na ilha, print com compartilhar e editar, sem internet, modo avião, roteador, perfis Trabalho, Casa e Carro, histórico do dia e backup dos ajustes."
+  "versionCode": 12,
+  "versionName": "0.12",
+  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.12.apk",
+  "sha256": "91ce196ca91be9f1d14fae8cd80d4ad5d1ca7ac0b2ad079a0dc61191bf7f3b26",
+  "notes": "Mais jeitos de ler a bateria dos fones e registro no diagnóstico para descobrir o que o seu celular informa."
 }

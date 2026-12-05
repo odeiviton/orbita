@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.10.apk",
-  "sha256": "83ce230c2f3373bb9cbb463aa70705dfbd3e46bee824dd3eaba11e76d63cc0d9",
-  "notes": "Atalhos, código do SMS, agenda e remédio, navegação, tela bloqueada, chuva chegando, timer arrastando, modo economia e mais animações."
+  "versionCode": 11,
+  "versionName": "0.11",
+  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.11.apk",
+  "sha256": "cb0cbfac932348e0df60467d95fdab53e462590cb4f3af26c172a6ae213aa300",
+  "notes": "Placa do Uber e 99 na ilha, print com compartilhar e editar, sem internet, modo avião, roteador, perfis Trabalho, Casa e Carro, histórico do dia e backup dos ajustes."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.9.apk",
-  "sha256": "385b25117b73c094cc8853ed459de62bc63f742d3f0a02b98c1ec010e0a02176",
-  "notes": "Atalhos rápidos (segure a câmera), copiar código do SMS, agenda e remédio com Tomei, navegação, gravação de tela, ilha na tela bloqueada."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.10.apk",
+  "sha256": "83ce230c2f3373bb9cbb463aa70705dfbd3e46bee824dd3eaba11e76d63cc0d9",
+  "notes": "Atalhos, código do SMS, agenda e remédio, navegação, tela bloqueada, chuva chegando, timer arrastando, modo economia e mais animações."
 }

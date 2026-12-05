@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.7.apk",
-  "sha256": "621caf68eb93391acfa92c1d9e2483377dc3313e08754e442bfb1f229ee825d0",
-  "notes": "Tudo da 0.6 (jeito iPhone, alertas do sistema, animações de mola) e a atualização pelo app corrigida."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.8.apk",
+  "sha256": "5ae0391172a39081857806fa23541adbea38918b0f1ebd7aa39f69f68be81eb0",
+  "notes": "Música some da ilha enquanto você está no próprio app (como no iPhone) e a cápsula ficou mais estreita."
 }

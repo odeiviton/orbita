@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.8.apk",
-  "sha256": "5ae0391172a39081857806fa23541adbea38918b0f1ebd7aa39f69f68be81eb0",
-  "notes": "Música some da ilha enquanto você está no próprio app (como no iPhone) e a cápsula ficou mais estreita."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apk": "https://raw.githubusercontent.com/odeiviton/orbita/main/releases/Orbita-v0.9.apk",
+  "sha256": "385b25117b73c094cc8853ed459de62bc63f742d3f0a02b98c1ec010e0a02176",
+  "notes": "Atalhos rápidos (segure a câmera), copiar código do SMS, agenda e remédio com Tomei, navegação, gravação de tela, ilha na tela bloqueada."
 }
